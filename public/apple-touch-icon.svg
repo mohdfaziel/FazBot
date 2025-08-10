@@ -1,0 +1,31 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle -->
+  <circle cx="90" cy="90" r="90" fill="#ffae28"/>
+  
+  <!-- Robot Head -->
+  <rect x="45" y="56" width="90" height="68" rx="17" fill="#ffffff"/>
+  
+  <!-- Eyes -->
+  <circle cx="67.5" cy="84" r="8.5" fill="#ffae28"/>
+  <circle cx="112.5" cy="84" r="8.5" fill="#ffae28"/>
+  
+  <!-- Eye Details -->
+  <circle cx="67.5" cy="84" r="3" fill="#ffffff"/>
+  <circle cx="112.5" cy="84" r="3" fill="#ffffff"/>
+  
+  <!-- Mouth -->
+  <rect x="73" y="101" width="34" height="8.5" rx="4.25" fill="#ffae28"/>
+  
+  <!-- Antenna -->
+  <rect x="87" y="34" width="6" height="22" fill="#ffffff"/>
+  <circle cx="90" cy="34" r="6" fill="#ffffff"/>
+  <circle cx="90" cy="34" r="3" fill="#ffae28"/>
+  
+  <!-- Side Details -->
+  <rect x="34" y="79" width="11" height="22" rx="5.5" fill="#ffffff"/>
+  <rect x="135" y="79" width="11" height="22" rx="5.5" fill="#ffffff"/>
+  
+  <!-- Additional Details -->
+  <rect x="56" y="45" width="68" height="4" rx="2" fill="#e0e0e0"/>
+  <rect x="56" y="135" width="68" height="4" rx="2" fill="#e0e0e0"/>
+</svg>
